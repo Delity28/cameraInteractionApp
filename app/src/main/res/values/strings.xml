@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Simple Camera</string>
+
+    <string name="btn_capture">Сделать снимок</string>
+    <string name="toast_saved">Снимок сохранён: %1$s</string>
+    <string name="toast_error">Ошибка съёмки: %1$s</string>
+    <string name="toast_no_camera">Нет доступа к камере</string>
+
+    <string name="preview_hint">Здесь появится последний снимок</string>
+</resources>
